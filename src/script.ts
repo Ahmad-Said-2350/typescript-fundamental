@@ -9,6 +9,9 @@ import './part-2/src/v8-narrowing-cont.js'
 import './part-2/src/v9-generic.js'
 import './part-2/src/v10-promises.js'
 import './part-2/src/oop/v2-class-vs-object.js'
+import './part-2/src/oop/v3-encapsulation.js'
+import './part-2/src/oop/v4-v5-inheritance.js'
+import './part-2/src/oop/v6-polymorphism.js'
 
 
 let myString    : string    = "Ahmad Said";
